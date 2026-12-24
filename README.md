@@ -1,7 +1,9 @@
-# tadarus.lab
+# tadaruslab
 
-Halaman jualan SIM Tahfizh dan Perakit Aplikasi Tahfizh.
+Halaman jualan Perakit Aplikasi Tahfizh dan SIM Tahfizh, tayang di https://tq21-eng.github.io/tadaruslab/
 
-Tayang di https://tq21-eng.github.io/tadaruslab/
+- `index.html`, `gaya.css`, `laman.js`: halaman
+- `video/`: rekaman layar asli aplikasi dengan data contoh, tanpa suara
+- `gambar/`, `huruf/`: gambar dan huruf
 
-Isi repo ini hanya halaman jualan. Kode produk dan kunci lisensi tidak disimpan di sini.
+Repo ini publik. Berkas produk berbayar dan kunci lisensi tidak boleh dimasukkan ke sini.
