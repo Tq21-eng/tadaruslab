@@ -71,7 +71,8 @@ section{padding-block:clamp(64px,8vw,108px)}
 .lengkap h3,.lengkap .harga{color:#fff}
 .cap{font-size:15px;font-weight:700;color:var(--teal-tua)}.lengkap .cap{color:var(--teal)}
 .paket h3{font:700 34px/1.1 "League Spartan",sans-serif;margin-top:10px}
-.harga{font:700 clamp(48px,6vw,64px)/1 "League Spartan",sans-serif;letter-spacing:-.02em;color:var(--navy);margin-top:26px}
+.coret{display:flex;flex-wrap:wrap;gap:2px 20px;margin-top:26px;font-size:17px}.coret s{font-weight:700;text-decoration-color:var(--merah);text-decoration-thickness:2px}.lengkap .coret s{text-decoration-color:#ff8f8f}
+.harga{font:700 clamp(48px,6vw,64px)/1 "League Spartan",sans-serif;letter-spacing:-.02em;color:var(--navy);margin-top:12px}
 .ket{font-size:15px;margin-top:4px}
 .paket ul{margin-block:26px 34px;display:grid;gap:13px}
 .paket li,.titik li{padding-left:24px;position:relative}
@@ -125,6 +126,18 @@ thead .kita{border-radius:12px 12px 0 0}tbody tr:last-child .kita{border-radius:
 .dua{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
 .titik{display:grid;gap:12px;margin-top:18px}
 .kurang{margin-top:44px;padding-top:26px;border-top:1px solid #c5d7d4;max-width:54em}
+.bawah a,footer a{color:var(--teal-tua);font-weight:600}
+.komunitas{background:var(--navy);color:#c9d8df}
+.komunitas .wadah{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.komunitas h2{color:#fff}.komunitas p{margin-top:18px;font-size:18px}
+.komunitas li{padding-block:20px;border-top:1px solid #2a4a67}.komunitas li:first-child{border-top:0}
+.komunitas b{display:block;color:var(--teal);font-size:20px;margin-bottom:4px}
+.produk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.produk a{display:flex;flex-direction:column;background:#fff;border-radius:22px;padding:clamp(24px,3vw,36px);box-shadow:inset 0 0 0 1px var(--garis);color:var(--redup);text-decoration:none;transition:box-shadow .2s}
+.produk a:hover{box-shadow:inset 0 0 0 2px var(--teal)}
+.produk b{font:700 28px/1.1 "League Spartan",sans-serif;color:var(--navy)}
+.produk span{margin-block:12px 20px}.produk em{margin-top:auto;font-style:normal;font-weight:700;color:var(--teal-tua);text-decoration:underline;text-underline-offset:4px}
+.semua{margin-top:32px;text-align:center}
 .catatan .wadah,.tanya{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:clamp(24px,5vw,72px)}
 .catatan div div{display:grid;gap:18px;font-size:19px;line-height:1.7}
 .catatan .nama{font-size:16px;line-height:1.6;color:var(--redup)}.nama b{color:var(--navy);font-size:18px}
@@ -144,7 +157,7 @@ footer .wadah{display:flex;flex-wrap:wrap;align-items:center;justify-content:spa
 
 @media(max-width:1040px){.kepala nav a:not(.tb){display:none}.kipas .tengah{--w:236px}.kipas .kiri,.kipas .kanan{--w:190px}.kipas .kiri{transform:translateX(-38%) rotate(-8deg)}.kipas .kanan{transform:translateX(38%) rotate(8deg)}.tiga .hp{--w:min(262px,100%)}.tiga{gap:22px}.tiga .hp{--w:27vw}}
 @media(max-width:820px){
-  .hero .wadah,.paket,.gaya-bagian .wadah,.aman .wadah,.kembang .wadah,.dua,.catatan .wadah,.tanya{grid-template-columns:minmax(0,1fr)}
+  .hero .wadah,.paket,.gaya-bagian .wadah,.aman .wadah,.komunitas .wadah,.produk,.kembang .wadah,.dua,.catatan .wadah,.tanya{grid-template-columns:minmax(0,1fr)}
   .hero .wadah{gap:48px}.aksi .tb{width:100%}.pengantar{font-size:17.5px}
   .kipas .tengah{--w:min(236px,60vw)}.kipas .kiri,.kipas .kanan{--w:min(186px,47vw)}
   .kipas .kiri{transform:translateX(-46%) rotate(-7deg)}.kipas .kanan{transform:translateX(46%) rotate(7deg)}
