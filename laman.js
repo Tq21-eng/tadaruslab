@@ -74,7 +74,7 @@ let urut = 0;
 pilihan.forEach(b => b.addEventListener("click", async () => {
   const g = b.dataset.g, ini = ++urut, baru = new Image();
   pilihan.forEach(x => x.setAttribute("aria-pressed", String(x === b)));
-  baru.src = "gambar/gaya-" + g + ".webp";
+  baru.src = "gambar/gaya-" + g + ".webp?v=4";
   try { await baru.decode(); } catch (e) { return; }
   if (ini !== urut) return;
   gambar.style.opacity = 0;

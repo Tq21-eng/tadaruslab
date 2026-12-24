@@ -103,6 +103,17 @@ section{padding-block:clamp(64px,8vw,108px)}
 .tiga .hp{--w:262px;margin-bottom:28px}
 .tiga h3+p{margin-top:8px;color:var(--redup)}
 
+.versi a{color:inherit;text-decoration:none}.versi a:hover{text-decoration:underline;text-underline-offset:4px}
+.lengkap li b{color:var(--teal)}
+.v3-baris{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(32px,6vw,88px);align-items:center}
+.v3-baris+.v3-baris{margin-top:clamp(56px,7vw,88px)}
+.v3-baris .hp{--w:290px;justify-self:center}
+.balik{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.balik .hp{order:2}
+.v3-teks h3{font:700 27px/1.15 "League Spartan",sans-serif}.v3-teks h3:not(:first-child){margin-top:30px}
+.v3-teks p{margin-top:8px;color:var(--redup);max-width:34em}
+.sertif{margin-top:22px;width:min(100%,520px);border-radius:8px;box-shadow:0 22px 44px -26px rgba(6,32,57,.6)}
+.cadangan{margin-top:clamp(56px,7vw,88px);background:var(--navy);color:#c9d8df;border-radius:22px;padding:clamp(26px,4vw,46px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 44px;align-items:center}
+.cadangan h3{font:700 30px/1.1 "League Spartan",sans-serif;color:#fff}.cadangan p{grid-row:2}.cadangan .tb{grid-row:1/3;grid-column:2}
 .aman{background:var(--navy);color:#c9d8df}
 .aman .wadah{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(32px,5vw,72px);align-items:start}
 .aman h2{color:#fff}.aman p{margin-top:18px}.aman .kecil{color:#a9bdc8}
@@ -157,6 +168,7 @@ footer .wadah{display:flex;flex-wrap:wrap;align-items:center;justify-content:spa
 
 @media(max-width:1040px){.kepala nav a:not(.tb){display:none}.kipas .tengah{--w:236px}.kipas .kiri,.kipas .kanan{--w:190px}.kipas .kiri{transform:translateX(-38%) rotate(-8deg)}.kipas .kanan{transform:translateX(38%) rotate(8deg)}.tiga .hp{--w:min(262px,100%)}.tiga{gap:22px}.tiga .hp{--w:27vw}}
 @media(max-width:820px){
+  .v3-baris,.cadangan{grid-template-columns:minmax(0,1fr)}.balik .hp{order:0}.v3-baris .hp{--w:min(262px,72vw)}.cadangan .tb{grid-row:auto;grid-column:auto;margin-top:14px}.cadangan p{grid-row:auto}
   .hero .wadah,.paket,.gaya-bagian .wadah,.aman .wadah,.komunitas .wadah,.produk,.kembang .wadah,.dua,.catatan .wadah,.tanya{grid-template-columns:minmax(0,1fr)}
   .hero .wadah{gap:48px}.aksi .tb{width:100%}.pengantar{font-size:17.5px}
   .kipas .tengah{--w:min(236px,60vw)}.kipas .kiri,.kipas .kanan{--w:min(186px,47vw)}
